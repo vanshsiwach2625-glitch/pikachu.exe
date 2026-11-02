@@ -40,3 +40,4 @@ int main() {
 }
 
 // Day 81: Include standard I/O library formatting
+// Day 81: Add documentation for enum day values
